@@ -6,6 +6,6 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
-- [ ] [Editing Critical Questions for Big Data (week2)](https://github.com/leoneckert/cdv-fall19/wiki/Critical-Questions-for-Big-Data-(week2))
+- [ ] [Editing Critical Questions for Big Data (week2)](Critical-Questions-for-Big-Data-(week2))
 - [ ] 👾[Coding Foundation Exercise (week 1)](Coding-Foundation-Exercise-(week1))
 
