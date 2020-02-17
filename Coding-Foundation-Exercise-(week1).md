@@ -1,4 +1,4 @@
-### Editing Coding Foundation Exercise (week1)
+### Coding Foundation Exercise (week1)
 
 [how to add your work](#how-to-add-your-work)
 
