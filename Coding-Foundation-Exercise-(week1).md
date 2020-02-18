@@ -6,7 +6,7 @@
 - [Lishan Qin](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week1/coding-foundation)
 - [William Zhang](https://github.com/MstXy/my-cdv-fall19/tree/master/my-work/week1/coding-foundation)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/week1/coding-foundation)
-- [NAME](LINK)
+- [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/week1/coding-foundation)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
