@@ -9,7 +9,7 @@
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/week1/coding-foundation)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week1/coding-foundation)
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week1/coding-foundation)
-- [NAME](LINK)
+- [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/week1/coding-foundation)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
