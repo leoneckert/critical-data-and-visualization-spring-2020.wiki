@@ -3,7 +3,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week1/coding-foundation)
-- [NAME](LINK)
+- [Lishan Qin](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week1/coding-foundation)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
