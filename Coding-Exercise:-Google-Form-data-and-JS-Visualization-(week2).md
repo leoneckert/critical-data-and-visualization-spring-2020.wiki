@@ -1,4 +1,4 @@
-### 👾Coding Exercise: Google Form data and JS Visualization (week2)
+### Coding Exercise: Google Form data and JS Visualization (week2)
 
 [how to add your work](#how-to-add-your-work)
 
