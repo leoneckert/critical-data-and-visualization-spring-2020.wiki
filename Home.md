@@ -6,7 +6,7 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
-- [ ] [👾Coding Exercise: Google Form data and JS Visualization (week2)](Coding-Exercise:-Google-Form-data-and-JS-Visualization-(week2))
+- [ ] [👾Coding Exercise: Google Form data and JS Visualization (week2)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Google-Form-data-and-JS-Visualization-(week2))
 - [ ] [Editing Critical Questions for Big Data (week2)](Critical-Questions-for-Big-Data-(week2))
 - [X] 👾[Coding Foundation Exercise (week 1)](Coding-Foundation-Exercise-(week1))
 
