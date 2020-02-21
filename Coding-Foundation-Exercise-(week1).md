@@ -15,7 +15,7 @@
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/blob/master/my-work/week1/coding-foundation)
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week1/coding-foundation)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week1/coding-foundation)
-
+- [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/week1/coding-foundation)
 
 #### how to add your work
 
