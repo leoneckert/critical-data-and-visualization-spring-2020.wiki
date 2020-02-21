@@ -3,7 +3,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - [William](https://github.com/MstXy/my-cdv-fall19/tree/master/my-work/week1/reading-response)
-- [NAME](LINK)
+- [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week1/Reading-Response)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
