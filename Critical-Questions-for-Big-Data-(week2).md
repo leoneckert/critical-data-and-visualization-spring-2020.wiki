@@ -4,7 +4,7 @@
 
 - [William](https://github.com/MstXy/my-cdv-fall19/tree/master/my-work/week1/reading-response)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week1/Reading-Response)
-- [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week1/reading-response)
+- [Lishan Qin](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week1/reading-response)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
