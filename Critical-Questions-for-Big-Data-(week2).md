@@ -7,7 +7,7 @@
 - [Lishan Qin](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week1/reading-response)
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/week1/reading-response)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/week1/reading-response)
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week1/reading-response)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
