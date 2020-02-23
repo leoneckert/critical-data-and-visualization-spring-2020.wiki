@@ -11,7 +11,7 @@
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/reading-response)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/blob/master/my-work/week1/reading-response/README.md)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/week1/reading-reflection)
-- [NAME](LINK)
+- [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week1/reading-response)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
