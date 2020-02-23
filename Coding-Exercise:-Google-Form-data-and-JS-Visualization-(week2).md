@@ -4,7 +4,7 @@
 
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week1/mini-project)
 - [William](https://github.com/MstXy/my-cdv-fall19/tree/master/my-work/week1/mini-project)
-- [NAME](LINK)
+- [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week1/mini-project)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
