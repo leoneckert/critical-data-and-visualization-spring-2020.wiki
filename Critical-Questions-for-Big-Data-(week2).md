@@ -14,7 +14,7 @@
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week1/reading-response)
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week1/reading-response)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week1/reading-response)
-- [NAME](LINK)
+- [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week1/reading-response)
 
 
 #### how to add your work
