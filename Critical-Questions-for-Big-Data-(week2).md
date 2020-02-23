@@ -10,7 +10,7 @@
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week1/reading-response)
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/reading-response)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/blob/master/my-work/week1/reading-response/README.md)
-- [NAME](LINK)
+- [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/week1/reading-reflection)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
