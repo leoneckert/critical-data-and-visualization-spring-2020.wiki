@@ -15,7 +15,7 @@
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week1/reading-response)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week1/reading-response)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week1/reading-response)
-- [NAME](LINK)
+- [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week1/reading-response) (I added, 🤗)
 
 
 
