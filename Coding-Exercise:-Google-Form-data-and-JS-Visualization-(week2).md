@@ -7,7 +7,7 @@
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week1/mini-project)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week1/mini-project)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/lab-1)
-- [NAME](LINK)
+- [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/week1/mini-project)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
