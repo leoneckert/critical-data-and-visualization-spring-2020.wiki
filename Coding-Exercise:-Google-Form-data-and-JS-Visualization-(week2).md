@@ -10,7 +10,7 @@
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/week1/mini-project)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week1/mini-project)
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/week1/mini-project)
-- [NAME](LINK)
+- [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week1/mini-project)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
