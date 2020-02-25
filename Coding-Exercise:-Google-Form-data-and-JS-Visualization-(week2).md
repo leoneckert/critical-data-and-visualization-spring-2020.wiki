@@ -11,7 +11,7 @@
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week1/mini-project)
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/week1/mini-project)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week1/mini-project)
-- [NAME](LINK)
+- [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/week2-firstDV)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
