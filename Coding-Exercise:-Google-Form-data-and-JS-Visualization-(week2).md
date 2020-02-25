@@ -12,7 +12,7 @@
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/week1/mini-project)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week1/mini-project)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/week2-firstDV)
-- [NAME](LINK)
+- [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week1/mini_project)
 - [NAME](LINK)
 - [NAME](LINK)
 
