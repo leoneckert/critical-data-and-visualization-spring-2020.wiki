@@ -14,6 +14,7 @@
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/week2-firstDV)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week1/mini_project)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week1/mini-project)
+- [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week1/mini-project)
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week2/js_data_viz)
 
 
