@@ -8,7 +8,7 @@
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week2/D3Intro)
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/week2/d3intro-week2)
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/week2/birds)
-- [NAME](LINK)
+- [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week2/self-tracking)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
