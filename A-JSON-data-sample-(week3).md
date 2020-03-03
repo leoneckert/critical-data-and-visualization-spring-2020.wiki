@@ -3,7 +3,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/blob/master/my-work/week3/data.json)
-- [NAME](LINK)
+- [William](https://github.com/MstXy/my-cdv-fall19/blob/master/my-work/week2/d3-practice/data.json)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
