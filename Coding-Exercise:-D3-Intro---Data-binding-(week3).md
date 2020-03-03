@@ -11,7 +11,7 @@
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week2/self-tracking)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/week3-d3FirstTry)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week2/d3-practice)
-- [NAME](LINK)
+- [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week3/D3%20intro)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
