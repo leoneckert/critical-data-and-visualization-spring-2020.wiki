@@ -4,7 +4,7 @@
 
 - [William](https://github.com/MstXy/my-cdv-fall19/tree/master/my-work/week2/d3-practice)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week2/%20D3practice)
-- [NAME](LINK)
+- [Novia](https://github.com/zw2375/my-cdv-ss20/blob/master/my-work/laughters)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
