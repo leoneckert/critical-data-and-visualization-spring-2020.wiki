@@ -11,7 +11,7 @@
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/blob/master/my-work/week2/lab-2/data.json)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/blob/master/my-work/week3/data.json)
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/week2/json)
-- [NAME](LINK)
+- [Sumner](https://github.com/baoatwork/my-cdv-ss20/blob/master/my-work/week2/self-tracking/myData.json)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
