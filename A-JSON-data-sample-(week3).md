@@ -9,7 +9,7 @@
 - [Novia](https://github.com/zw2375/my-cdv-ss20/blob/master/my-work/laughters/laughters.json)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week2/json-data)
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/blob/master/my-work/week2/lab-2/data.json)
-- [NAME](LINK)
+- [Thea](https://github.com/TheaSang/my-cdv-ss20/blob/master/my-work/week3/data.json)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
