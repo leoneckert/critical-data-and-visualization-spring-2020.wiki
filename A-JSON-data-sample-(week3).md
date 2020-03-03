@@ -14,7 +14,7 @@
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/blob/master/my-work/week2/self-tracking/myData.json)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/blob/master/my-work/week3-d3FirstTry/data.json)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/blob/master/my-work/week2/d3-practice/data.json)
-- [NAME](LINK)
+- [Crystal](https://github.com/crystal630/my-cdv-ss20/blob/master/my-work/lab02/data.json)
 - [NAME](LINK)
 
 
