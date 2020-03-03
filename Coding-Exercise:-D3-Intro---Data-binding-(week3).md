@@ -13,7 +13,7 @@
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week2/d3-practice)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week3/D3%20intro)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/lab02)
-- [NAME](LINK)
+- [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week3/d3_intro)
 - [NAME](LINK)
 - [NAME](LINK)
 
