@@ -2,7 +2,7 @@
 
 [how to add your work](#how-to-add-your-work)
 
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/blob/master/my-work/week3/data.json)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
