@@ -10,7 +10,7 @@
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/week2/birds)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week2/self-tracking)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/week3-d3FirstTry)
-- [NAME](LINK)
+- [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week2/d3-practice)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
