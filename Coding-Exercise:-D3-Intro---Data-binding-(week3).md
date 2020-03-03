@@ -6,7 +6,7 @@
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week2/%20D3practice)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/blob/master/my-work/laughters)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week2/D3Intro)
-- [NAME](LINK)
+- [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/week2/d3intro-week2)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
