@@ -12,7 +12,7 @@
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/blob/master/my-work/week3/data.json)
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/week2/json)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/blob/master/my-work/week2/self-tracking/myData.json)
-- [NAME](LINK)
+- [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/blob/master/my-work/week3-d3FirstTry/data.json)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
