@@ -3,7 +3,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - [William](https://github.com/MstXy/my-cdv-fall19/tree/master/my-work/week2/d3-practice)
-- [NAME](LINK)
+- [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week2/%20D3practice)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
