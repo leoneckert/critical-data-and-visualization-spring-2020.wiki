@@ -7,7 +7,7 @@
 - [Lishan](https://github.com/lq455/my-cdv-ss20/blob/master/my-work/week2/%20D3practice/data2.json)
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/blob/master/my-work/week3/data.json)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/blob/master/my-work/laughters/laughters.json)
-- [NAME](LINK)
+- [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week2/json-data)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
