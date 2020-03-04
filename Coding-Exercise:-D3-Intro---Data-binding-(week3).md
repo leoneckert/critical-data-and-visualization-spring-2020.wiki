@@ -14,7 +14,7 @@
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week3/D3%20intro)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/lab02)
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week3/d3_intro)
-- [NAME](LINK)
+- [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week2/lab-2)
 - [NAME](LINK)
 
 
