@@ -13,7 +13,7 @@
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/blob/master/my-work/week3/Listening%20Response.md)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week3/Automating%20Inequality)
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week4/reading-response)
-- [NAME](LINK)
+- [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week3-Assignment/Podcast-response)
 - [NAME](LINK)
 - [NAME](LINK)
 
