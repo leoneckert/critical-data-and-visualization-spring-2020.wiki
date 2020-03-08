@@ -10,7 +10,7 @@
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week3/reading-response)
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/week3/reading-response)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week4/Reading-Response)
-- [NAME](LINK)
+- [Kris](https://github.com/Kris4869/my-cdv-ss20/blob/master/my-work/week3/Listening%20Response.md)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
