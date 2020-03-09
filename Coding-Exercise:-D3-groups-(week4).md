@@ -4,7 +4,7 @@
 
 - [William](https://github.com/MstXy/my-cdv-fall19/tree/master/my-work/week3/d3-practice)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week3/Group)
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week4/group-exercise)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
