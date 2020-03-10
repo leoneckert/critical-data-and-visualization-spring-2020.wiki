@@ -2,7 +2,7 @@
 
 [how to add your work](#how-to-add-your-work)
 
-- [William](https://github.com/MstXy/my-cdv-fall19/tree/master/my-work/week4/data%20zine/prototype)
+- [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
