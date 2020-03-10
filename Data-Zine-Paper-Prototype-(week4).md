@@ -6,7 +6,7 @@
 - [William](https://github.com/MstXy/my-cdv-fall19/tree/master/my-work/week4/data%20zine/prototype%20(with%20words))
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/data-zine%20/paper%20prototype)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week4/prototype)
-- [NAME](LINK)
+- [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week4/paper%20prototype)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
