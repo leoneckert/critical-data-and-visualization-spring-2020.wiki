@@ -6,7 +6,7 @@
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week3/Group)
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week4/group-exercise)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week3/d3-class.group)
-- [NAME](LINK)
+- [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/week3/birds)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
