@@ -12,7 +12,7 @@
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/blob/master/my-work/week4/paperPrototype_Lydia.jpeg)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week4/Prototype)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/blob/master/my-work/week4/datazine-paperprototype-Sumner.pdf)
-- [NAME](LINK)
+- [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week4/prototype)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
