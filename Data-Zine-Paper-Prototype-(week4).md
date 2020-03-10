@@ -9,7 +9,7 @@
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week4/paper%20prototype)
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/week4/prototype)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week3-Assignment/datazine-prototype)
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/blob/master/my-work/week4/paperPrototype_Lydia.jpeg)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
