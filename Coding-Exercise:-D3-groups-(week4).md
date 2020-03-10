@@ -10,7 +10,7 @@
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week3-Assignment/group)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week3/week3lab/%20D3practice)
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/week2/d3intro-week2)
-- [NAME](LINK)
+- [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week4/Code%20exercise)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
