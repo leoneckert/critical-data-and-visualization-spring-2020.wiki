@@ -3,7 +3,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/week3/prototype)
-- [NAME](LINK)
+- [William](https://github.com/MstXy/my-cdv-fall19/tree/master/my-work/week4/data%20zine/prototype%20(with%20words))
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
