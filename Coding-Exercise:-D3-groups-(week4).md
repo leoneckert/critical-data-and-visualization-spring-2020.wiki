@@ -9,7 +9,7 @@
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/week3/birds)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week3-Assignment/group)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week3/week3lab/%20D3practice)
-- [NAME](LINK)
+- [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/week2/d3intro-week2)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
