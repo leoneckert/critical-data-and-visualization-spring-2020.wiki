@@ -14,7 +14,7 @@
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/blob/master/my-work/week4/datazine-paperprototype-Sumner.pdf)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week4/prototype)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/prototype)
-- [NAME](LINK)
+- [Yufeng](https://github.com/yz3440/my-cdv-ss20/blob/master/my-work/week4/data-zine-prototype/yufeng-datazine-paperprototype-a4.pdf)
 - [NAME](LINK)
 
 
