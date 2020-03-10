@@ -11,7 +11,7 @@
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week3-Assignment/datazine-prototype)
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/blob/master/my-work/week4/paperPrototype_Lydia.jpeg)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week4/Prototype)
-- [NAME](LINK)
+- [Sumner](https://github.com/baoatwork/my-cdv-ss20/blob/master/my-work/week4/datazine-paperprototype-Sumner.pdf)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
