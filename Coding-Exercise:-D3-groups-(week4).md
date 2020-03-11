@@ -14,7 +14,7 @@
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week3/self-tracking-class)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/lab03)
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week4/d3_groups)
-- [NAME](LINK)
+- [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week3/lab-3)
 - [NAME](LINK)
 
 
