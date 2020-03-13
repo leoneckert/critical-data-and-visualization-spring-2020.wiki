@@ -5,7 +5,7 @@
 - [William](https://github.com/MstXy/my-cdv-fall19/tree/master/my-work/week4/reading-response)
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/blob/master/my-work/week5/README.md)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week5/reading-response)
-- [NAME](LINK)
+- [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week5)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
