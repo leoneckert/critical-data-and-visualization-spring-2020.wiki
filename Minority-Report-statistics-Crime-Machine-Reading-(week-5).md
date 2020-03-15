@@ -12,7 +12,7 @@
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/blob/master/my-work/week4/reading-response/README.md)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week5/Reading-Response)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week4/Prediction)
-- [NAME](LINK)
+- [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/week4/reading-response)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
