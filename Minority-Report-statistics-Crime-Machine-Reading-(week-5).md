@@ -14,7 +14,7 @@
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week4/Prediction)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/week4/reading-response)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/blob/master/my-work/week4/writing.md)
-- [Sumner]https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week4/reading-response)
+- [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week4/reading-response)
 - [NAME](LINK)
 
 
