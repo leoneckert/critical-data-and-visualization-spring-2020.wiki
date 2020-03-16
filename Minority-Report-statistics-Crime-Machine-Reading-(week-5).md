@@ -15,7 +15,7 @@
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/week4/reading-response)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/blob/master/my-work/week4/writing.md)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week4/reading-response)
-- [NAME](LINK)
+- [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week4/reading-response)
 
 
 #### how to add your work
