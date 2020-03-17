@@ -6,7 +6,7 @@
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week5/data-zine/zine-code)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/data-zine%20/datazine-template)
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/datazine/Hear-the-birds-sing)
-- [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/datazine-Ellen)
+- [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week4/zine1)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
