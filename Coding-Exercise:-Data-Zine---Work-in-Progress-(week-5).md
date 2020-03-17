@@ -3,7 +3,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - [William](https://github.com/MstXy/my-cdv-fall19/tree/master/my-work/week4/data%20zine/data_zine_programming)
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week5/data-zine)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
