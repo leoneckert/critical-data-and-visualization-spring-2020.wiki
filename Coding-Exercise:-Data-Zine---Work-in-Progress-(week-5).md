@@ -8,7 +8,7 @@
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/datazine/Hear-the-birds-sing)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week4/zine1)
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week6/datazine-chrome-history)
-- [NAME](LINK)
+- [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week5/datazine-template)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
