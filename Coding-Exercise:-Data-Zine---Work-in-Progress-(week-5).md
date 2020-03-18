@@ -11,7 +11,7 @@
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week5/datazine-template)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/draft)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/datazine-kenneth)
-- [NAME](LINK)
+- [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week4/datazine-template)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
