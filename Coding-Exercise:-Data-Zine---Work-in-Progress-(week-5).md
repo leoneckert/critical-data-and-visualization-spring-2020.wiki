@@ -12,7 +12,7 @@
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/draft)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/datazine-kenneth)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week4/datazine-template)
-- [NAME](LINK)
+- [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/datazine-template)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
