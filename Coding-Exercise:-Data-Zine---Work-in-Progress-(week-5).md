@@ -13,7 +13,7 @@
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/datazine-kenneth)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week4/datazine-template)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/datazine-template)
-- [NAME](LINK)
+- [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week5/datazine)
 - [NAME](LINK)
 - [NAME](LINK)
 
