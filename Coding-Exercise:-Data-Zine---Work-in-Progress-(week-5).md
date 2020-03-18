@@ -10,7 +10,7 @@
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week6/datazine-chrome-history)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week5/datazine-template)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/draft)
-- [NAME](LINK)
+- [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/datazine-kenneth)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
