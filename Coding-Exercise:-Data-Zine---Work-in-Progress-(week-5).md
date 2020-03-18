@@ -15,7 +15,7 @@
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/datazine-template)
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week5/datazine)
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/datazine-Ellen)
-- [NAME](LINK)
+- [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week5/datazine)
 
 
 #### how to add your work
