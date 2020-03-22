@@ -7,7 +7,7 @@
 - [Crystal](https://drive.google.com/open?id=1ekII2QQYt0zID3RRE9GtzCKZevPLhaRs)
 - [Lishan](https://drive.google.com/file/d/1Q8TcH_kWAEvI811hbBx5afDV4D3llDd9/view?usp=sharing)
 - [Kris](https://drive.google.com/drive/folders/1es18O3IMwhZj00WaHHfh4U4sbsHNbM4C)
-- [NAME](LINK)
+- [Daisy](https://drive.google.com/open?id=1D0IM_kascbPkt-IL_4EikNvE-n6bBknR)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
