@@ -7,7 +7,7 @@ On each section's page, you can add links to your work.
 ###### Sections:
 
 - [ ] 🎉[Data Zine Presentations (week 6)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Data-Zine-Presentations-(week-6))
-- [ ] 👾[Coding Exercise: Data Zine - Work in Progress (week 5)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Data-Zine---Work-in-Progress-(week-5))
+- [X] 👾[Coding Exercise: Data Zine - Work in Progress (week 5)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Data-Zine---Work-in-Progress-(week-5))
 - [X] 📚[Minority Report/statistics/Crime Machine Reading (week 5)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Minority-Report-statistics-Crime-Machine-Reading-(week-5))
 - [X] [Data Zine Paper Prototype (week 4)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Data-Zine-Paper-Prototype-(week4))
 - [X] 👾[Coding Exercise: D3 groups (week 4)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-D3-groups-(week4))
