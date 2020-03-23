@@ -12,7 +12,7 @@
 - [Sumner](https://drive.google.com/file/d/1jGD4d-O5Z0-4As4-8JGyWq_6z936Q7mA/view?usp=sharing)
 - [Yufeng](https://drive.google.com/open?id=1S-v9d2iQh1vzbFNdqA01prEWRYJKuPBe)
 - [Novia](https://drive.google.com/file/d/1pwnxQYoB6K7djnBDR_j80Aymii6GTfUn/view?usp=sharing)
-- [Thea](https://drive.google.com/drive/folders/1es18O3IMwhZj00WaHHfh4U4sbsHNbM4C)
+- [Thea](https://drive.google.com/file/d/1gNaB8yjp9gCBRLMBdnK-4eCLBNTsRWuD/view?usp=sharing)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
