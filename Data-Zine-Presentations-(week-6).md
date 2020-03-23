@@ -13,7 +13,7 @@
 - [Yufeng](https://drive.google.com/open?id=1S-v9d2iQh1vzbFNdqA01prEWRYJKuPBe)
 - [Novia](https://drive.google.com/file/d/1pwnxQYoB6K7djnBDR_j80Aymii6GTfUn/view?usp=sharing)
 - [Thea](https://drive.google.com/file/d/1gNaB8yjp9gCBRLMBdnK-4eCLBNTsRWuD/view?usp=sharing)
-- [NAME](LINK)
+- [Ellen](https://drive.google.com/file/d/1o60J04fFO5RizlTA1XEyM-RZ2mxF9Wcd/view?usp=sharing)
 - [NAME](LINK)
 - [NAME](LINK)
 
