@@ -3,7 +3,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - [William](https://github.com/MstXy/my-cdv-spring20/tree/master/my-work/week6/data%20storytelling)
-- [NAME](LINK)
+- [Thea](https://github.com/TheaSang/my-cdv-ss20/blob/master/my-work/week6/README.md)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
