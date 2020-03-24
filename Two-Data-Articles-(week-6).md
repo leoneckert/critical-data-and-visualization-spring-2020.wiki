@@ -6,7 +6,7 @@
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/blob/master/my-work/week6/README.md)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/blob/master/my-work/Article.md)
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week6/data-articles)
-- [NAME](LINK)
+- [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week6)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
