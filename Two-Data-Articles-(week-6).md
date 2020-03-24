@@ -7,7 +7,7 @@
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/blob/master/my-work/Article.md)
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week6/data-articles)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week6)
-- [NAME](LINK)
+- [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week5)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
