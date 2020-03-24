@@ -9,7 +9,7 @@
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week6)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week5)
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/blob/master/my-work/week6/data-story.md)
-- [NAME](LINK)
+- [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week6/data-references)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
