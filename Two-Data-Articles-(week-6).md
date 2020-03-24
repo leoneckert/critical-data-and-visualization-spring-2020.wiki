@@ -12,7 +12,7 @@
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week6/data-references)
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/blob/master/my-work/week6/README.md)
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/blob/master/my-work/week6/visualizationArticle/README.md)
-- [NAME](LINK)
+- [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week6/Data%20article)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
