@@ -13,7 +13,7 @@
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/blob/master/my-work/week6/README.md)
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/blob/master/my-work/week6/visualizationArticle/README.md)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week6/Data%20article)
-- [NAME](LINK)
+- [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week6/story-with-data-visualization)
 - [NAME](LINK)
 - [NAME](LINK)
 
