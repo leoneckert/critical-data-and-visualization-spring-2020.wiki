@@ -11,7 +11,7 @@
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/blob/master/my-work/week6/data-story.md)
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week6/data-references)
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/blob/master/my-work/week6/README.md)
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/blob/master/my-work/week6/visualizationArticle/README.md)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
