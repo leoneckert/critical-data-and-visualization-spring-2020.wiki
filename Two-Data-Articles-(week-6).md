@@ -5,7 +5,7 @@
 - [William](https://github.com/MstXy/my-cdv-spring20/tree/master/my-work/week6/data%20storytelling)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/blob/master/my-work/week6/README.md)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/blob/master/my-work/Article.md)
-- [NAME](LINK)
+- [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week6/data-articles)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
