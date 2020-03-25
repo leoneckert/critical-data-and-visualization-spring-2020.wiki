@@ -15,7 +15,7 @@
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week6/Data%20article)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week6/story-with-data-visualization)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/blob/master/my-work/week5/2%20article.md)
-- [NAME](LINK)
+- [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week6/response)
 
 
 #### how to add your work
