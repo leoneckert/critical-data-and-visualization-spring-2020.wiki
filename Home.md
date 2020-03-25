@@ -7,7 +7,7 @@ On each section's page, you can add links to your work.
 ###### Sections:
 
 - [ ] 👾[Coding Exercise: Enter, Update, Hans Rosling Viz (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Enter,-Update,-Hans-Rosling-Viz-(week-7))
-- [ ] [Two Data Articles (week 6)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Two-Data-Articles-(week-6))
+- [X] [Two Data Articles (week 6)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Two-Data-Articles-(week-6))
 - [X] 🎉[Data Zine Presentations (week 6)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Data-Zine-Presentations-(week-6))
 - [X] 👾[Coding Exercise: Data Zine - Work in Progress (week 5)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Data-Zine---Work-in-Progress-(week-5))
 - [X] 📚[Minority Report/statistics/Crime Machine Reading (week 5)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Minority-Report-statistics-Crime-Machine-Reading-(week-5))
