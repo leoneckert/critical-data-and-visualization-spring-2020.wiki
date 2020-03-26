@@ -1,4 +1,4 @@
-### 5 slides x 20 seconds presentations
+### 5 slides x 20 seconds presentations (week 7)
 
 [how to add your work](#how-to-add-your-work)
 
