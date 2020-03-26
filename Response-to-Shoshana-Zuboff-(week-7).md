@@ -1,4 +1,4 @@
-### Response to Shoshana Zuboff
+### Response to Shoshana Zuboff (week 7)
 
 [how to add your work](#how-to-add-your-work)
 
