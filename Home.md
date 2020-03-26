@@ -6,8 +6,8 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
-- [ ] 📚[Response to Shoshana Zuboff](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Response-to-Shoshana-Zuboff)
-- [ ] [5 slides x 20 seconds presentations](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/5-slides-x-20-seconds-presentations)
+- [ ] 📚[Response to Shoshana Zuboff (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Response-to-Shoshana-Zuboff-(week-7))
+- [ ] [5 slides x 20 seconds presentations (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/5-slides-x-20-seconds-presentations-(week-7))
 - [ ] [Pre-Selection: 3 dataset (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Pre-Selection:-3-dataset-(week-7))
 - [ ] 👾[Coding Exercise: Enter, Update, Hans Rosling Viz (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Enter,-Update,-Hans-Rosling-Viz-(week-7))
 - [X] [Two Data Articles (week 6)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Two-Data-Articles-(week-6))
