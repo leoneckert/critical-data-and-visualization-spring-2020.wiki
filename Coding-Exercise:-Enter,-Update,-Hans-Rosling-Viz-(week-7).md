@@ -4,7 +4,7 @@
 
 - [William](https://github.com/MstXy/my-cdv-spring20/tree/master/my-work/week6/rosling-start/rosling-start)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week6/rosling-start)
-- [NAME](LINK)
+- [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week6/rosling-start)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
