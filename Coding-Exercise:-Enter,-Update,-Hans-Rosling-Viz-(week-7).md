@@ -6,7 +6,7 @@
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week6/rosling-start)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week6/rosling-start)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/lab06)
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week6/rosling-start)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
