@@ -8,7 +8,7 @@
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/lab06)
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week6/rosling-start)
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week7/rosling-country-population)
-- [NAME](LINK)
+- [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week6/lab-6/rosling-start)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
