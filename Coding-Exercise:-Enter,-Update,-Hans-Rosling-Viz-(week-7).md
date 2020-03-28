@@ -10,7 +10,7 @@
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week7/rosling-country-population)
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week6/lab-6/rosling-start)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week6/rosling-start%20)
-- [NAME](LINK)
+- [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week6/Week6-Assignment)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
