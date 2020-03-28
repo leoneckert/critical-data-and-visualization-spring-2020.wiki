@@ -6,7 +6,7 @@
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/blob/master/my-work/week6/datasets.md)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/week07)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week7/dataset)
-- [NAME](LINK)
+- [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week7/Dataset)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
