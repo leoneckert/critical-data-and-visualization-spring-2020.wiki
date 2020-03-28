@@ -3,7 +3,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week7/dataset-resource)
-- [NAME](LINK)
+- [Iris](https://github.com/Iris-666/my-cdv-ss20/blob/master/my-work/week6/datasets.md)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
