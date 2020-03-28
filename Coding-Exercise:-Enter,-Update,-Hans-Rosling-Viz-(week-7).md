@@ -12,7 +12,7 @@
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week6/rosling-start%20)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week6/Week6-Assignment)
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/week6/rosling-start)
-- [NAME](LINK)
+- [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week6/coding)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
