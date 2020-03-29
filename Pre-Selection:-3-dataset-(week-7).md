@@ -12,7 +12,7 @@
 - [William](https://github.com/MstXy/my-cdv-spring20/tree/master/my-work/week7/datasets)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week6/Week6-Assignment/dataset-assignment)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week7)
-- [NAME](LINK)
+- [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week6/dataset)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
