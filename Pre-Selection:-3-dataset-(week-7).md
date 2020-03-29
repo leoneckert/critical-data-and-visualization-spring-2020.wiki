@@ -14,7 +14,7 @@
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week7)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week6/dataset)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week7/dataset)
-- [NAME](LINK)
+- [Kris](https://github.com/Kris4869/my-cdv-ss20/blob/master/my-work/week6/3-data/data_source.md)
 - [NAME](LINK)
 
 
