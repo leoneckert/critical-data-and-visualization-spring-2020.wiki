@@ -3,7 +3,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/blob/master/my-work/week7/response.md)
-- [NAME](LINK)
+- [William](https://github.com/MstXy/my-cdv-spring20/tree/master/my-work/week6/Surveillance%20Capitalism)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
