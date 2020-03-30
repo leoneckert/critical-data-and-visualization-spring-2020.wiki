@@ -15,7 +15,7 @@
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week6/dataset)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week7/dataset)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/blob/master/my-work/week6/3-data/data_source.md)
-- [NAME](LINK)
+- [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week7/dataset)
 
 
 #### how to add your work
