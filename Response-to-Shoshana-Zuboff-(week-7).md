@@ -6,7 +6,7 @@
 - [William](https://github.com/MstXy/my-cdv-spring20/tree/master/my-work/week6/Surveillance%20Capitalism)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week7/Reading-Response)
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/blob/master/my-work/week7/VideoResponse.md)
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week7/survallience-capitalism)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
