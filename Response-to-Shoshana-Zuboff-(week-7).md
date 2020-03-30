@@ -5,7 +5,7 @@
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/blob/master/my-work/week7/response.md)
 - [William](https://github.com/MstXy/my-cdv-spring20/tree/master/my-work/week6/Surveillance%20Capitalism)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week7/Reading-Response)
-- [NAME](LINK)
+- [Ellen](https://github.com/Ellen25/my-cdv-ss20/blob/master/my-work/week7/VideoResponse.md)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
