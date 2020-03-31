@@ -10,7 +10,7 @@
 - [Thea](https://docs.google.com/presentation/d/1McqX5FZRT4r3-nLmw53pm-ElXGAILuWVnx7_kTMST4s/edit?usp=sharing)
 - [Sumner](https://docs.google.com/presentation/d/1mhfgNJMI3jN0poZzWe6s22Jf2cXQjBfxTvFxXpsnTqM/edit?usp=sharing)
 - [Yufeng](https://docs.google.com/presentation/d/1dNVSKyirV6kYyYKHdXBrI-wRAGIaMVNzX0Qvk4HVLBU/view)
-- [NAME](LINK)
+- [Lishan](https://docs.google.com/presentation/d/1V_Yx1QoDyumNp3CjcasqKDUnGRm9Q3NSf3dnRm-JH3s/edit?usp=sharing)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
