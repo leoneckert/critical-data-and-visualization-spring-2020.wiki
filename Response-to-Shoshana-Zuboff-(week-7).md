@@ -9,7 +9,7 @@
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week7/survallience-capitalism)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week7/Reading)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week7/ReadingResponse)
-- [NAME](LINK)
+- [Kris](https://github.com/Kris4869/my-cdv-ss20/blob/master/my-work/week7/reading.md)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
