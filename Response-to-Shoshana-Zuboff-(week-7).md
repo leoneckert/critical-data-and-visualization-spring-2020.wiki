@@ -12,7 +12,7 @@
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/blob/master/my-work/week7/reading.md)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week7/response)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week7/response)
-- [NAME](LINK)
+- [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week7/Surveillance%20Capitalism)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
