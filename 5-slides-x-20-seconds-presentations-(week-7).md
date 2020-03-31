@@ -9,7 +9,7 @@
 - [Novia](https://docs.google.com/presentation/d/1nF_JU7Gs5ll2Qy2c-jMiyArQwP0MJSFsfP32qAbM7CE/edit?usp=sharing)
 - [Thea](https://docs.google.com/presentation/d/1McqX5FZRT4r3-nLmw53pm-ElXGAILuWVnx7_kTMST4s/edit?usp=sharing)
 - [Sumner](https://docs.google.com/presentation/d/1mhfgNJMI3jN0poZzWe6s22Jf2cXQjBfxTvFxXpsnTqM/edit?usp=sharing)
-- [NAME](LINK)
+- [Yufeng](https://docs.google.com/presentation/d/1dNVSKyirV6kYyYKHdXBrI-wRAGIaMVNzX0Qvk4HVLBU/view)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
