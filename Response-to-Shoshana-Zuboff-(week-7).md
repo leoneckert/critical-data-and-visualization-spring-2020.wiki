@@ -13,7 +13,7 @@
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week7/response)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week7/response)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week7/Surveillance%20Capitalism)
-- [NAME](LINK)
+- [Crystal](https://github.com/crystal630/my-cdv-ss20/blob/master/my-work/week07/REPLY.md)
 - [NAME](LINK)
 - [NAME](LINK)
 
