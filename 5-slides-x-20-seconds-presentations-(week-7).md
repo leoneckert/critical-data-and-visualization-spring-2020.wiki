@@ -5,7 +5,7 @@
 - [William](https://docs.google.com/presentation/d/1r5TCol-0nreBduKQmjUihaXX7V8DehjwzvzK19u9Ykg/edit?usp=sharing)
 - [Iris](https://docs.google.com/presentation/d/1yd44-MOozOwWR_JZ_u6F4fasEFLVYt7Vl__92SEwD1Q/edit?usp=sharing)
 - [Daisy](https://docs.google.com/presentation/d/1v69Jb758v4J07s_IsNa4i-hM-6qMgirNpy1ChUlVi6g/edit?usp=sharing)
-- [NAME](LINK)
+- [Kris](https://drive.google.com/file/d/17BZ8cy9DJ3xnbyuj-FRr44HB8VWwVEPp/view?usp=sharing)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
