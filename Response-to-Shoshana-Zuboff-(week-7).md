@@ -8,7 +8,7 @@
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/blob/master/my-work/week7/VideoResponse.md)
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week7/survallience-capitalism)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week7/Reading)
-- [NAME](LINK)
+- [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week7/ReadingResponse)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
