@@ -11,7 +11,7 @@
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week7/ReadingResponse)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/blob/master/my-work/week7/reading.md)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week7/response)
-- [NAME](LINK)
+- [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week7/response)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
