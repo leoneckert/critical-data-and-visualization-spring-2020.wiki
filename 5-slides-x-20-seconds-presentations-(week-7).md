@@ -12,7 +12,7 @@
 - [Yufeng](https://docs.google.com/presentation/d/1dNVSKyirV6kYyYKHdXBrI-wRAGIaMVNzX0Qvk4HVLBU/view)
 - [Lishan](https://docs.google.com/presentation/d/1V_Yx1QoDyumNp3CjcasqKDUnGRm9Q3NSf3dnRm-JH3s/edit?usp=sharing)
 - [Shiny](https://docs.google.com/presentation/d/1SeM9EhhzbHVcDsg7s3-rGSE2mkd-T5l2Z2MY9D1XMa0/edit?usp=sharing)
-- [NAME](LINK)
+- [Kenneth](https://docs.google.com/presentation/d/1GhHfqlmacRW2ESFi3CGygB0YadOEQjMiwD6mGze-N6Y/edit#slide=id.g82af27d13e_0_19)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
