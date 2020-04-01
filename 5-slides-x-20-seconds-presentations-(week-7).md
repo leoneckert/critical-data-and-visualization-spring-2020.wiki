@@ -14,8 +14,8 @@
 - [Shiny](https://docs.google.com/presentation/d/1SeM9EhhzbHVcDsg7s3-rGSE2mkd-T5l2Z2MY9D1XMa0/edit?usp=sharing)
 - [Kenneth](https://docs.google.com/presentation/d/1GhHfqlmacRW2ESFi3CGygB0YadOEQjMiwD6mGze-N6Y/edit#slide=id.g82af27d13e_0_19)
 - [Lydia](https://docs.google.com/presentation/d/1FnLIXiiNM9EttaPk0JnDGhr4Mq1bSDvLG-a30scFdcM/edit?usp=sharing)
-- [NAME](LINK)
-- [NAME](LINK)
+- [Crystal](https://drive.google.com/open?id=15hr4tC8UtUFpmQDvAvwgDwA4n51poAo1xHrjWSoHKN8)
+- [Ellen](https://drive.google.com/open?id=1Saaw7uXTm_Y59Ab4e2cOrQRQ9Ho_yVJ9)
 
 
 #### how to add your work
