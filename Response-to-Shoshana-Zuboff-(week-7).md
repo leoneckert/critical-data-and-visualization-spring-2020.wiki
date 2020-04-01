@@ -15,7 +15,7 @@
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week7/Surveillance%20Capitalism)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/blob/master/my-work/week07/REPLY.md)
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week7/talk-response)
-- [NAME](LINK)
+- [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week7/surveillance-capitalism-repsonse)
 
 
 #### how to add your work
