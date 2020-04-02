@@ -6,10 +6,12 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
-- [ ] 📚[Response to Shoshana Zuboff (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Response-to-Shoshana-Zuboff-(week-7))
-- [ ] [5 slides x 20 seconds presentations (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/5-slides-x-20-seconds-presentations-(week-7))
-- [ ] [Pre-Selection: 3 dataset (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Pre-Selection:-3-dataset-(week-7))
-- [ ] 👾[Coding Exercise: Enter, Update, Hans Rosling Viz (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Enter,-Update,-Hans-Rosling-Viz-(week-7))
+- [ ] 👾[Coding Exercise: Enter, Update, Exit Advanced (week 8)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Enter,-Update,-Exit-Advanced-(week-8))
+- [ ] 📚[Response to "Right to be forgotten" and "The End of Privacy As We Know It?" (week 8)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Response-to-%22Right-to-be-forgotten%22-and-%22The-End-of-Privacy-As-We-Know-It%3F%22-(week-8))
+- [X] 📚[Response to Shoshana Zuboff (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Response-to-Shoshana-Zuboff-(week-7))
+- [X] [5 slides x 20 seconds presentations (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/5-slides-x-20-seconds-presentations-(week-7))
+- [X] [Pre-Selection: 3 dataset (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Pre-Selection:-3-dataset-(week-7))
+- [X] 👾[Coding Exercise: Enter, Update, Hans Rosling Viz (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Enter,-Update,-Hans-Rosling-Viz-(week-7))
 - [X] [Two Data Articles (week 6)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Two-Data-Articles-(week-6))
 - [X] 🎉[Data Zine Presentations (week 6)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Data-Zine-Presentations-(week-6))
 - [X] 👾[Coding Exercise: Data Zine - Work in Progress (week 5)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Data-Zine---Work-in-Progress-(week-5))
