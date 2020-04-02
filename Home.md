@@ -18,7 +18,7 @@ On each section's page, you can add links to your work.
 - [X] 📚[Minority Report/statistics/Crime Machine Reading (week 5)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Minority-Report-statistics-Crime-Machine-Reading-(week-5))
 - [X] [Data Zine Paper Prototype (week 4)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Data-Zine-Paper-Prototype-(week4))
 - [X] 👾[Coding Exercise: D3 groups (week 4)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-D3-groups-(week4))
-- [X] 📚[Responses to Automating Inequality (week 4)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Responses-to-Automating-Inequality-(week4))
+- [X] 📚[Response to Automating Inequality (week 4)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Responses-to-Automating-Inequality-(week4))
 - [X] 👾[Coding Exercise: D3 Intro - Data binding (week 3)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-D3-Intro---Data-binding-(week3))
 - [X] [A JSON data sample (week 3)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/A-JSON-data-sample-(week3))
 - [X] 📚[Comments to Your Are Your Data (week 3)](https://docs.google.com/document/d/1hl5ehstO1GhcWEio7DIl55m22Aqr3FDEl8rDK2bdsTQ/edit?usp=sharing)
