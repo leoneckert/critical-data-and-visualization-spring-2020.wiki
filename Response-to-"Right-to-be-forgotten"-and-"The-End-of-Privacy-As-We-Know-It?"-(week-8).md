@@ -3,7 +3,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - [William](https://github.com/MstXy/my-cdv-spring20/tree/master/my-work/week7/podcast-response)
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/blob/master/my-work/week8/podcast-response/README.md)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
