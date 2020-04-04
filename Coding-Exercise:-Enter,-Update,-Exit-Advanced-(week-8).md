@@ -5,7 +5,7 @@
 - [William](https://github.com/MstXy/my-cdv-spring20/tree/master/my-work/week7/lab7-start)
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/week8/lab7-start)
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week8/lab7)
-- [NAME](LINK)
+- [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week7/coding)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
