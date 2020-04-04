@@ -7,7 +7,7 @@
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/blob/master/my-work/week8/podcast-response.md)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week8/readingResponse)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/blob/master/my-work/week7/radiolab.md)
-- [NAME](LINK)
+- [Ellen](https://github.com/Ellen25/my-cdv-ss20/blob/master/my-work/week8/response.md)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
