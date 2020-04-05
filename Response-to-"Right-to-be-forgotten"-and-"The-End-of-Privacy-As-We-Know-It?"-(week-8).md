@@ -13,7 +13,7 @@
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week8/reading)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/week08)
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week8/podcast_response)
-- [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week8)
+- [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week8/response)
 - [NAME](LINK)
 - [NAME](LINK)
 
