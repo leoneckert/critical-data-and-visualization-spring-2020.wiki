@@ -11,7 +11,7 @@
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week8/Reading-Response)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week8/podcast%20reply)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week8/reading)
-- [NAME](LINK)
+- [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/week08)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
