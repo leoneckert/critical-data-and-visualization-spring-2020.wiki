@@ -10,7 +10,7 @@
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/blob/master/my-work/week8/response.md)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week8/Reading-Response)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week8/podcast%20reply)
-- [NAME](LINK)
+- [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week8/reading)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
