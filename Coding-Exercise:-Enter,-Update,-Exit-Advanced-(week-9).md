@@ -8,7 +8,7 @@
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week7/coding)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week8/lab7-start)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week8/lab7-start)
-- [NAME](LINK)
+- [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/lab7-start)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
