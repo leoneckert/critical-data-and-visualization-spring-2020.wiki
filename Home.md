@@ -6,6 +6,7 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
+- [ ] 🎈[Data Story Contextual Progress Report & Presentation (week 10)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Data-Story-Contextual-Progress-Report-&-Presentation-(week-10))
 - [ ] 👾[Coding Exercise: Enter, Update, Exit Advanced (week 8)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Enter,-Update,-Exit-Advanced-(week-8))
 - [ ] 📚[Response to "Right to be forgotten" and "The End of Privacy As We Know It?" (week 8)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Response-to-%22Right-to-be-forgotten%22-and-%22The-End-of-Privacy-As-We-Know-It%3F%22-(week-8))
 - [X] 📚[Response to Shoshana Zuboff (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Response-to-Shoshana-Zuboff-(week-7))
