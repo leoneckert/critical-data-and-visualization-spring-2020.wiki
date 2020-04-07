@@ -10,7 +10,7 @@
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week8/lab7-start)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/lab7-start)
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week7/lab7-start)
-- [NAME](LINK)
+- [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/lab7-start)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
