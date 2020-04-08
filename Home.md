@@ -8,7 +8,7 @@ On each section's page, you can add links to your work.
 
 - [ ] 🎈[Data Story Contextual Progress Report & Presentation (week 10)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Data-Story-Contextual-Progress-Report-&-Presentation-(week-10))
 - [ ] 👾[Coding Exercise: Enter, Update, Exit Advanced (week 9)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Enter,-Update,-Exit-Advanced-(week-9))
-- [ ] 📚[Response to "Right to be forgotten" and "The End of Privacy As We Know It?" (week 8)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Response-to-%22Right-to-be-forgotten%22-and-%22The-End-of-Privacy-As-We-Know-It%3F%22-(week-8))
+- [X] 📚[Response to "Right to be forgotten" and "The End of Privacy As We Know It?" (week 8)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Response-to-%22Right-to-be-forgotten%22-and-%22The-End-of-Privacy-As-We-Know-It%3F%22-(week-8))
 - [X] 📚[Response to Shoshana Zuboff (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Response-to-Shoshana-Zuboff-(week-7))
 - [X] [5 slides x 20 seconds presentations (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/5-slides-x-20-seconds-presentations-(week-7))
 - [X] [Pre-Selection: 3 dataset (week 7)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Pre-Selection:-3-dataset-(week-7))
