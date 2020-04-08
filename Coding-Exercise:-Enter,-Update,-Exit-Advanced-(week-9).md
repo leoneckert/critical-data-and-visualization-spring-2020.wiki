@@ -15,7 +15,7 @@
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/week8/lab7-start)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week8/lab7-start)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week7/lab)
-- [NAME](LINK)
+- [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week9/lab7-data_manipulation)
 
 
 #### how to add your work
