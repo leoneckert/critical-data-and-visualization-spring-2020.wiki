@@ -9,7 +9,7 @@
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week8/line-exercise/line-2-start)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week9/line-exercise/line-2-start)
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/week9/line-exercise/line-2-start)
-- [NAME](LINK)
+- [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week9/code%20exercise/line-2-start)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
