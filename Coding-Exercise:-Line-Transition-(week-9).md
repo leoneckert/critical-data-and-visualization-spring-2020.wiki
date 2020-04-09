@@ -6,7 +6,7 @@
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/my-work/week9/line-exercise/line-2-start)
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week9/line-exercise/line-2-start)
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week9/lab8/line-2-start)
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week8/line-exercise/line-2-start)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
