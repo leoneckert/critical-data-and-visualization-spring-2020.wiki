@@ -11,7 +11,7 @@
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/week9/line-exercise/line-2-start)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week9/code%20exercise/line-2-start)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week8/coding)
-- [NAME](LINK)
+- [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week8/line-exercise/line-3-start)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
