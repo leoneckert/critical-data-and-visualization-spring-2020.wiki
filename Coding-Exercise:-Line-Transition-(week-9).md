@@ -14,7 +14,7 @@
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week8/line-exercise/line-3-start)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/lab08)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week8/line-exercise/line-2-start)
-- [NAME](LINK)
+- [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/line-exercise/line-2-start)
 - [NAME](LINK)
 
 
