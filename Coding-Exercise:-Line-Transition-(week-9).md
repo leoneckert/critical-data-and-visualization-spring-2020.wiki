@@ -15,7 +15,7 @@
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/lab08)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week8/line-exercise/line-2-start)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/line-exercise/line-2-start)
-- [NAME](LINK)
+- [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week9/line-2-start)
 
 
 #### how to add your work
