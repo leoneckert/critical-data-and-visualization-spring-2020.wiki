@@ -13,7 +13,7 @@
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week8/coding)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week8/line-exercise/line-3-start)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/lab08)
-- [NAME](LINK)
+- [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week8/line-exercise/line-2-start)
 - [NAME](LINK)
 - [NAME](LINK)
 
