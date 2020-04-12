@@ -12,7 +12,7 @@ please replace NAME, REPORT-LINK & SLIDES-LINK
 - Lishan: [Report](https://drive.google.com/open?id=1vzr-584GWrgX8rM3jO0ZwrZogOLJPXT_) / [Slides](https://drive.google.com/open?id=1Nb7KYRkp8rw17FpyAXA2i-XDtjH9JCFlgLcwQbpuozg)
 - Kris: [Report](https://docs.google.com/document/d/117h_qEg2DuOE0qQck-iaOhwp3k3a5CQfNWZjGmex6ps/edit?usp=sharing) / [Slides](https://docs.google.com/presentation/d/1oyARNG_A17pofumodaFfwAZUOVAwqOFV-RJ7Cwmg_Ws/edit#slide=id.p)
 - Yufeng: [Report](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week10/data-story-contextual-report) / [Slides](https://docs.google.com/presentation/d/1CDPF4o_mct3Zt_c14PaOB6nz_s7vy0N8w3SipJ2fijs/edit?usp=sharing)
-- NAME: [Report](REPORT-LINK) / [Slides](SLIDES-LINK)
+- Novia: [Report](https://docs.google.com/document/d/1oqWm8pUzAvL15Ra18X6EB_kAvwbB9Bx5FB3JQeVlLwM/edit?usp=sharing) / [Slides](https://docs.google.com/presentation/d/1Vo9zOvIJXxbaf17oSenaKcljNlkqv6lOqYUrULt5cQA/edit?usp=sharing)
 - NAME: [Report](REPORT-LINK) / [Slides](SLIDES-LINK)
 - NAME: [Report](REPORT-LINK) / [Slides](SLIDES-LINK)
 - NAME: [Report](REPORT-LINK) / [Slides](SLIDES-LINK)
