@@ -10,7 +10,7 @@ please replace NAME, REPORT-LINK & SLIDES-LINK
 - Ellen: [Report](https://docs.google.com/document/d/1iuMh06JEFQepRUZFiy9UvzkwVGhsdDHhMYDXtTcOtFo/edit?usp=sharing) / [Slides](https://docs.google.com/presentation/d/1dHGkif7UoinhSvQC9usAV7D-tEh6PF7jAGNosMEfJnU/edit?usp=sharing)
 - Lydia: [Report](https://docs.google.com/document/d/15P-9srTd5LZrz87vROhTgdmkKu5a_JS5uSSn1cpPWzw/edit) / [Slides](https://docs.google.com/presentation/d/1fHiAgtAVor-dAtL_NQKUffxrKPhxDMcouRt8qNHla8c/edit#slide=id.p)
 - Lishan: [Report](https://drive.google.com/open?id=1vzr-584GWrgX8rM3jO0ZwrZogOLJPXT_) / [Slides](https://drive.google.com/open?id=1Nb7KYRkp8rw17FpyAXA2i-XDtjH9JCFlgLcwQbpuozg)
-- NAME: [Report](REPORT-LINK) / [Slides](SLIDES-LINK)
+- Kris: [Report](https://docs.google.com/document/d/117h_qEg2DuOE0qQck-iaOhwp3k3a5CQfNWZjGmex6ps/edit?usp=sharing) / [Slides](https://docs.google.com/presentation/d/1oyARNG_A17pofumodaFfwAZUOVAwqOFV-RJ7Cwmg_Ws/edit#slide=id.p)
 - NAME: [Report](REPORT-LINK) / [Slides](SLIDES-LINK)
 - NAME: [Report](REPORT-LINK) / [Slides](SLIDES-LINK)
 - NAME: [Report](REPORT-LINK) / [Slides](SLIDES-LINK)
