@@ -15,6 +15,6 @@ please replace NAME, REPORT-LINK & SLIDES-LINK
 - Novia: [Report](https://docs.google.com/document/d/1oqWm8pUzAvL15Ra18X6EB_kAvwbB9Bx5FB3JQeVlLwM/edit?usp=sharing) / [Slides](https://docs.google.com/presentation/d/1Vo9zOvIJXxbaf17oSenaKcljNlkqv6lOqYUrULt5cQA/edit?usp=sharing)
 - Daisy: [Report](https://docs.google.com/document/d/1w02UF2xBMCf1Qb5dLhEpX-d0dSCP4hpCf-v2th38wqM/edit?usp=sharing) / [Slides](https://docs.google.com/presentation/d/1yps69hD-zEcIddzYYeHV8tpB4LqcWKN2g1NN8N8qu58/edit?usp=sharing)
 - Sumner: [Report](https://drive.google.com/file/d/1aSFvTQr4OuQeU3xDu8jAFsvUuAlr67gR/view?usp=sharing) / [Slides](https://docs.google.com/presentation/d/1iWHJcDmNHKWuXv0EYtQxItAZLkU5LAfaxB26GRVc8RA/edit?usp=sharing)
-- Shiny: [Report](https://drive.google.com/open?id=1p06ZfgRpWAvEc_iqTColzu6QiE_VwXyV) / [Slides](SLIDES-LINK)
+- Shiny: [Report](https://drive.google.com/open?id=1p06ZfgRpWAvEc_iqTColzu6QiE_VwXyV) / [Slides](https://drive.google.com/open?id=1RqI3YjOk-BaQAjrtgUCD7ZO-PW27TXCVYjd04l5WLOA)
 
 
