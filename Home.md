@@ -6,8 +6,8 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
-- [ ] 📚[Comments to "The Messy Truth About Social Credit"](https://docs.google.com/document/d/1LMBrmO3giz2HnF9NKbrIRx7W4m7rwxfPb5nlL0kEZkI/edit?usp=sharing)
 - [ ] 👾[Coding Exercise: the map exercise (week 11)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-the-map-exercise-(week-11))
+- [ ] 📚[Comments to "The Messy Truth About Social Credit" (week 11)](https://docs.google.com/document/d/1LMBrmO3giz2HnF9NKbrIRx7W4m7rwxfPb5nlL0kEZkI/edit?usp=sharing)
 - [X] 🎈[Data Story Contextual Progress Report & Presentation (week 10)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Data-Story-Contextual-Progress-Report-&-Presentation-(week-10))
 - [X] 👾[Coding Exercise: Line Transition (week 9)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Line-Transition-(week-9))
 - [X] 👾[Coding Exercise: Enter, Update, Exit Advanced (week 9)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Enter,-Update,-Exit-Advanced-(week-9))
