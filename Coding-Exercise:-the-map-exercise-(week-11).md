@@ -9,7 +9,7 @@
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/week11/line-to-map-start)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/lab09/line-to-map-start)
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week11/line-to-map)
-- [NAME](LINK)
+- [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week8/map-lab)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
