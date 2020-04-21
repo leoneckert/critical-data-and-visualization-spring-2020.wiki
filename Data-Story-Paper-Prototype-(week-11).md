@@ -9,7 +9,7 @@
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/blob/master/my-work/week11/datastory-paperprotot.pdf)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/blob/master/my-work/Data_story%20prototype/Paper_prototype_compressed.pdf)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/datastory/paperPrototype)
-- [NAME](LINK)
+- [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week11)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
