@@ -7,7 +7,7 @@
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/blob/master/my-work/week11/datastory_prototype/datastory_prototype.pdf)
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/blob/master/my-work/week11/datastory-paperprototype.pdf)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/blob/master/my-work/week11/datastory-paperprotot.pdf)
-- [NAME](LINK)
+- [Crystal](https://github.com/crystal630/my-cdv-ss20/blob/master/my-work/Data_story%20prototype/Paper_prototype_compressed.pdf)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
