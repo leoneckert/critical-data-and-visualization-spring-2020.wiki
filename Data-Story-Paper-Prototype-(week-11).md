@@ -3,7 +3,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week10/prototype)
-- [NAME](LINK)
+- [William](https://github.com/MstXy/my-cdv-spring20/blob/master/my-work/week10/paper_prototypes.pdf)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
