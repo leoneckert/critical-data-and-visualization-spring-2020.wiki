@@ -12,7 +12,7 @@
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week8/map-lab)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/line-to-map-start)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week9/coding)
-- [NAME](LINK)
+- [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week9/line-exercise/line-to-map-start)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
