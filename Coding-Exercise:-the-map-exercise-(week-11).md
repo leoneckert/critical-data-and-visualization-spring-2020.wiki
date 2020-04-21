@@ -11,7 +11,7 @@
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week11/line-to-map)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week8/map-lab)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/line-to-map-start)
-- [NAME](LINK)
+- [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/week9/coding)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
