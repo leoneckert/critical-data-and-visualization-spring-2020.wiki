@@ -14,7 +14,7 @@
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week11/paper-prototype)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/blob/master/my-work/week10/paper_prototype)
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/blob/master/my-work/week11/datastory-prototype/datastory-paperprototype-a4-portrait.pdf)
-- [NAME](LINK)
+- [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/blob/master/my-work/week11/data-story-prototype.pdf)
 - [NAME](LINK)
 
 
