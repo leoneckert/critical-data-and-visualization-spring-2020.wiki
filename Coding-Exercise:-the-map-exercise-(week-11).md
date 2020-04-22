@@ -15,7 +15,7 @@
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week9/line-exercise/line-to-map-start)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/week10/line-to-map-start)
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week11/map-exercise)
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week9/geoExercise)
 
 
 #### how to add your work
