@@ -11,7 +11,7 @@
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/datastory/paperPrototype)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week11)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/blob/master/my-work/week10/prototype/datastory-paperprototype-sumner.pdf)
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week11/paper-prototype)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
