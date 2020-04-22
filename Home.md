@@ -6,9 +6,10 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
+- [ ] 👾[Coding Exercise: Data Story Website minus visualizations (week 12)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Data-Story-Website-minus-visualizations-(week-12))
 - [ ] 📚[Response to "Seeing Like a State" and Cambridge Analytica articles (week 12)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Seeing-Like-a-State-and-Cambridge-Analytica-(week-12))
-- [ ] [Data Story Paper Prototype (week 11)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Data-Story-Paper-Prototype-(week-11))
-- [ ] 👾[Coding Exercise: the map exercise (week 11)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-the-map-exercise-(week-11))
+- [X] [Data Story Paper Prototype (week 11)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Data-Story-Paper-Prototype-(week-11))
+- [X] 👾[Coding Exercise: the map exercise (week 11)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-the-map-exercise-(week-11))
 - [X] 📚[Comments to "The Messy Truth About Social Credit" (week 11)](https://docs.google.com/document/d/1LMBrmO3giz2HnF9NKbrIRx7W4m7rwxfPb5nlL0kEZkI/edit?usp=sharing)
 - [X] 🎈[Data Story Contextual Progress Report & Presentation (week 10)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Data-Story-Contextual-Progress-Report-&-Presentation-(week-10))
 - [X] 👾[Coding Exercise: Line Transition (week 9)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Line-Transition-(week-9))
