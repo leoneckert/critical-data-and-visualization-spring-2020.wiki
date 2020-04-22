@@ -10,7 +10,7 @@
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/blob/master/my-work/Data_story%20prototype/Paper_prototype_compressed.pdf)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/datastory/paperPrototype)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week11)
-- [NAME](LINK)
+- [Sumner](https://github.com/baoatwork/my-cdv-ss20/blob/master/my-work/week10/prototype/datastory-paperprototype-sumner.pdf)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
