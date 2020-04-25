@@ -2,7 +2,7 @@
 
 [how to add your work](#how-to-add-your-work)
 
-- [NAME](LINK)
+- [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/dataStory)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
