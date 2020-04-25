@@ -8,7 +8,7 @@
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/week11)
 - [William](https://github.com/MstXy/my-cdv-spring20/tree/master/my-work/week10/reading-response)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/week11)
-- [NAME](LINK)
+- [Kris](https://github.com/Kris4869/my-cdv-ss20/blob/master/my-work/week11/reading)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
