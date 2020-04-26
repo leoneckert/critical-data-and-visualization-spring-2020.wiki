@@ -12,7 +12,7 @@
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/blob/master/my-work/week11/README.md)
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week12/reading-response)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/Week12/readingResponse)
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week11/reading-response)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
