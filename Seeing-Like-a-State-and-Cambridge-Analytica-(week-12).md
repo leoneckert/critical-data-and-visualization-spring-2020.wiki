@@ -15,7 +15,7 @@
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/week11/reading-response)
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week12/reading-response)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/week11)
-- [NAME](LINK)
+- [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/week12/reading)
 
 
 #### how to add your work
