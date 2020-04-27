@@ -5,7 +5,7 @@
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/dataStory)
 - [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week12/datastory-outline)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/data-story)
-- [NAME](LINK)
+- [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/data-story)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
