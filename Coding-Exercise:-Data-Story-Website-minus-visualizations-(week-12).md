@@ -7,7 +7,7 @@
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/data-story)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/data-story)
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/data-story)
-- [NAME](LINK)
+- [William](https://github.com/MstXy/my-cdv-spring20/tree/master/my-work/data%20story%20test/scatterplot)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
