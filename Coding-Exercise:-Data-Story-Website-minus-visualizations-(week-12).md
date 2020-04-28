@@ -9,7 +9,7 @@
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/data-story)
 - [William](https://github.com/MstXy/my-cdv-spring20/tree/master/my-work/data%20story%20test/scatterplot)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/Final%20Project)
-- [NAME](LINK)
+- [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/data-story-1)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
