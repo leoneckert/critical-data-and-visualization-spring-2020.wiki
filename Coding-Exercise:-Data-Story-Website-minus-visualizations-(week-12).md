@@ -11,7 +11,7 @@
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/Final%20Project)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/data-story-1)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/project%20website)
-- [NAME](LINK)
+- [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/final)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
