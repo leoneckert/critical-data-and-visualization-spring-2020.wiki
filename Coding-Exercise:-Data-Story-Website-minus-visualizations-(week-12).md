@@ -12,7 +12,7 @@
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/data-story-1)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/project%20website)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/final)
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/final)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
