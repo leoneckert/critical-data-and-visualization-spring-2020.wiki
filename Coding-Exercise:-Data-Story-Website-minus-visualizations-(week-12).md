@@ -15,7 +15,7 @@
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/final)
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/superheroes)
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week12/data-story-rough)
-- [NAME](LINK)
+- [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/project_prep)
 
 
 #### how to add your work
