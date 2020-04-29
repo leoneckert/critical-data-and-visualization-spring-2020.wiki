@@ -13,7 +13,7 @@
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/project%20website)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/final)
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/final)
-- [NAME](LINK)
+- [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/superheroes)
 - [NAME](LINK)
 - [NAME](LINK)
 
