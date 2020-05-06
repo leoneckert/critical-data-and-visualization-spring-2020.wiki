@@ -8,7 +8,7 @@
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/data-story-1)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/project-progress)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/finaldraft)
-- [NAME](LINK)
+- [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/data-story)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
