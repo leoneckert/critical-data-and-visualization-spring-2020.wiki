@@ -6,7 +6,7 @@
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/data-story)
 - [William](https://github.com/MstXy/my-cdv-spring20/tree/master/my-work/data%20story%20test/scatterplot)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/data-story-1)
-- [NAME](LINK)
+- [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/project-progress)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
