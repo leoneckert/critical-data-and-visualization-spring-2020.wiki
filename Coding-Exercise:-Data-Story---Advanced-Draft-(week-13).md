@@ -12,7 +12,7 @@
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week12/data-story-rough)
 - [Yufeng](https://digicam-data-story.now.sh/)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/final)
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/final)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
