@@ -13,7 +13,7 @@
 - [Yufeng](https://digicam-data-story.now.sh/)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/final)
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/final)
-- [NAME](LINK)
+- [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/data-story)
 - [NAME](LINK)
 - [NAME](LINK)
 
