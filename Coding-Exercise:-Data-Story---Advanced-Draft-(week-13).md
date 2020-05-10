@@ -14,7 +14,7 @@
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/final)
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/final)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/data-story)
-- [NAME](LINK)
+- [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/dataStory)
 - [NAME](LINK)
 
 
