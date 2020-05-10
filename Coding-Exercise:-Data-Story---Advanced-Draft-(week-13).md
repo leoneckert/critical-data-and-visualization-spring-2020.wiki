@@ -6,7 +6,7 @@
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/data-story)
 - [William](https://github.com/MstXy/my-cdv-spring20/tree/master/my-work/data%20story%20test/scatterplot)
 - [Lishan](https://github.com/lq455/my-cdv-ss20/tree/master/my-work/data-story-1)
-- [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/project-progress)
+- [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/Data%20Story)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/finaldraft)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/data-story)
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week12/data-story-rough)
