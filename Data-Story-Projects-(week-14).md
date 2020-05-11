@@ -7,7 +7,7 @@
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week12/data-story-rough)
 - [Lishan](https://github.com/chbrandt/pndb/blob/master/scripts/data_download/MOON.geojson)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/Final%20Project)
-- [NAME](LINK)
+- [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/final)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
