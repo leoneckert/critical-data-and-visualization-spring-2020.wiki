@@ -10,7 +10,7 @@
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/finaldraft)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/data-story)
 - [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week12/data-story-rough)
-- [Yufeng](https://digicam-data-story.now.sh/)
+- [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week13/datastory-outline)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/final)
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/final)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/data-story)
