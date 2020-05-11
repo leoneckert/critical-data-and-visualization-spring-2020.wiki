@@ -6,7 +6,8 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
-- [ ] 👾[Coding Exercise: Data Story Advanced Draft (week 13)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Data-Story---Advanced-Draft-(week-13))
+- [ ] [Data Story Projects (week 14)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Data-Story-Projects-(week-14))
+- [X] 👾[Coding Exercise: Data Story Advanced Draft (week 13)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Data-Story---Advanced-Draft-(week-13))
 - [X] 👾[Coding Exercise: Data Story Website minus visualizations (week 12)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Coding-Exercise:-Data-Story-Website-minus-visualizations-(week-12))
 - [X] 📚[Response to "Seeing Like a State" and Cambridge Analytica articles (week 12)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Seeing-Like-a-State-and-Cambridge-Analytica-(week-12))
 - [X] [Data Story Paper Prototype (week 11)](https://github.com/leoneckert/critical-data-and-visualization-spring-2020/wiki/Data-Story-Paper-Prototype-(week-11))
