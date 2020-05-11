@@ -3,7 +3,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - [William](https://github.com/MstXy/Emojified-Social-Media)
-- [NAME](LINK)
+- [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/Data%20Story)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
