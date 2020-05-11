@@ -11,7 +11,7 @@
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/dataStory)
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/data-story)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/data-story)
-- [NAME](LINK)
+- [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/superheroes)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
