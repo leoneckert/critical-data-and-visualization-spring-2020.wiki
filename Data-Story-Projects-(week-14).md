@@ -4,7 +4,7 @@
 
 - [William](https://github.com/MstXy/Emojified-Social-Media)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/Data%20Story)
-- [NAME](LINK)
+- [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week12/data-story-rough)
 - [NAME](LINK)
 - [NAME](LINK)
 - [NAME](LINK)
