@@ -15,7 +15,7 @@
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/data-story)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/final)
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/final)
-- [NAME](LINK)
+- [Yufeng](https://github.com/yz3440/my-cdv-ss20/tree/master/my-work/week13/datastory-outline)
 
 
 #### how to add your work
