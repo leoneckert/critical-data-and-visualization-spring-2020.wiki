@@ -14,7 +14,7 @@
 - [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/superheroes)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/data-story)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/final)
-- [NAME](LINK)
+- [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/final)
 - [NAME](LINK)
 
 
