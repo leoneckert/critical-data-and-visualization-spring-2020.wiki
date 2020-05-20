@@ -4,7 +4,7 @@
 
 - [William](https://github.com/MstXy/Emojified-Social-Media)
 - [Thea](https://github.com/TheaSang/my-cdv-ss20/tree/master/my-work/TheMonthlyHogwarts)
-- [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week12/data-story-rough)
+- [Shiny](https://github.com/Shiny-Niu-Wu/my-cdv-ss20/tree/master/my-work/week12/data-story)
 - [Lishan](https://github.com/chbrandt/pndb/blob/master/scripts/data_download/MOON.geojson)
 - [Crystal](https://github.com/crystal630/my-cdv-ss20/tree/master/my-work/Final%20Project)
 - [Kris](https://github.com/Kris4869/my-cdv-ss20/tree/master/my-work/final)
