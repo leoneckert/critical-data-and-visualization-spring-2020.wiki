@@ -11,7 +11,7 @@
 - [Ellen](https://github.com/Ellen25/my-cdv-ss20/tree/master/my-work/dataStory)
 - [Iris](https://github.com/Iris-666/my-cdv-ss20/tree/master/data-story)
 - [Kenneth](https://github.com/KENNETH233/my-cdv-ss20/tree/master/my-work/data-story)
-- [Novia](https://github.com/zw2375/my-cdv-ss20/tree/master/my-work/superheroes)
+- [Novia](https://github.com/zw2375/Superheroes-Not-so-Super-on-Gender)
 - [Daisy](https://github.com/QianyiChen532/my-cdv-ss20/tree/master/my-work/data-story)
 - [Sumner](https://github.com/baoatwork/my-cdv-ss20/tree/master/my-work/final)
 - [Lydia](https://github.com/LydiaYan628/my-cdv-ss20/tree/master/my-work/final)
